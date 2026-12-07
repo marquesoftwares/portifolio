@@ -487,8 +487,8 @@ h2 span {
 }
 
 .about {
-  padding-top: clamp(7rem, 14vw, 13rem);
-  padding-bottom: clamp(8rem, 16vw, 15rem);
+  padding-top: clamp(4rem, 8vw, 7rem);
+  padding-bottom: clamp(4rem, 8vw, 7rem);
   background: var(--paper);
   color: var(--ink);
 }
@@ -869,7 +869,7 @@ h2 span {
 .final-cta {
   background: var(--coral);
   color: var(--ink);
-  padding: clamp(5rem, 12vw, 11rem) var(--pad);
+  padding: clamp(3.5rem, 7vw, 7rem) var(--pad) clamp(3rem, 6vw, 6rem);
   position: relative;
   overflow: hidden;
 }
@@ -889,7 +889,7 @@ h2 span {
   line-height: 0.82;
   letter-spacing: -0.1em;
   font-weight: 500;
-  margin: 4rem 0 3rem;
+  margin: 2.5rem 0 2rem;
 }
 
 .final-cta h2 em {
