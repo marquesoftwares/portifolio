@@ -696,6 +696,9 @@ h2 span {
   height: clamp(13rem, 27vw, 27rem);
   display: grid;
   place-items: center;
+  color: inherit;
+  text-decoration: none;
+  cursor: pointer;
   border: 0;
   border-radius: 0;
   margin-bottom: 1rem;
@@ -706,6 +709,11 @@ h2 span {
     conic-gradient(from var(--project-neon-angle), #ff624c, #ff3f5e, #ff9b84, #4f8cff, #ff4aa2, #ff624c) border-box;
   box-shadow: 0 0 0.7rem rgba(255, 98, 76, 0.3);
   animation: project-neon-orbit 7s linear infinite;
+}
+
+.project-visual:focus-visible {
+  outline: 2px solid var(--coral);
+  outline-offset: 4px;
 }
 
 @keyframes project-neon-orbit {
